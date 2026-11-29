@@ -15,7 +15,7 @@ client.on('ready', () => {
 			required: true
 		}]
 	}];
-	client.application.commands.set(data, '***REMOVED***');
+	client.application.commands.set(data, process.env.DISCORD_GUILD_ID);
 	console.log(`login!!(${client.user.tag})`);
 });
 
